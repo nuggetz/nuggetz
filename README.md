@@ -37,6 +37,8 @@ Custom integrations for Home Assistant, installable via HACS.
 * __[TradePulse](https://github.com/nuggetz/ha-tradepulse)__ – Track stocks, ETFs,
   forex & crypto as native HA sensors. Real-time prices, news aggregation, and insider
   trading data. No API key required.
+* __[Outdoor Environment](https://github.com/nuggetz/ha-outdoor-environment)__ – 80+ outdoor environment sensors via Open-Meteo.
+  Air quality, UV, weather, pollen, solar radiation, agro metrics. No API key required.
 
 ## 🤝 Let's Connect
 
