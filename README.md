@@ -39,6 +39,8 @@ Custom integrations for Home Assistant, installable via HACS.
   trading data. No API key required.
 * __[Outdoor Environment](https://github.com/nuggetz/ha-outdoor-environment)__ – 80+ outdoor environment sensors via Open-Meteo.
   Air quality, UV, weather, pollen, solar radiation, agro metrics. No API key required.
+* __[Fuel Prices (Italy)](https://github.com/nuggetz/ha-fuel-prices-ita)__ – Real-time Italian fuel prices from MIMIT open data.
+  No API key required.
 
 ## 🤝 Let's Connect
 
