@@ -20,8 +20,6 @@ secure and resilient digital future.
   for Flipper Zero – A modular toolkit to perform non-intrusive security assessments on Windows systems
 * __[CTF Writeups](https://github.com/nuggetz/ctf)__ – Collection of walkthroughs
   and writeups for Capture The Flag challenges (HTB, THM, picoCTF)
-* __[Build your own home lab - BYOHL](https://github.com/nuggetz/BYOHL)__ – A series
-  of guides to test and have fun with self-hosted services
 * More open-source tools, payloads, and scripts in development – stay tuned!
 
 ## 🏠 Home Assistant Custom Components
@@ -41,6 +39,8 @@ Custom integrations for Home Assistant, installable via HACS.
   Air quality, UV, weather, pollen, solar radiation, agro metrics. No API key required.
 * __[Fuel Prices (Italy)](https://github.com/nuggetz/ha-fuel-prices-ita)__ – Real-time Italian fuel prices from MIMIT open data.
   No API key required.
+* __[Wallet by BudgetBakers](https://github.com/nuggetz/ha-wallet)__ – Unofficial integration for Wallet
+  by BudgetBakers via its official REST API. Balances, budgets and spending sensors, plus services to add and manage cash entries.
 
 ## 🤝 Let's Connect
 
